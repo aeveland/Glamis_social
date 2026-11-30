@@ -63,7 +63,7 @@ tools/build-app.sh
 
 This compiles the app, builds its icon from `brand/app-icon.png`, and puts **Glamis Post.app** on the Desktop. The app remembers this repo's location, so rebuild if the repo folder moves. Run it again after any change to `main.swift`.
 
-The posting schedule (feed days, ramp-up windows) is coded into the app too. Keep it in sync with `CLAUDE.md` and `tools/nudge.py`.
+The posting schedule (feed days, ramp-up windows) is coded into the app too. Keep it in sync with `CLAUDE.md`.
 
 ## Raspberry Pi (in setup)
 
@@ -100,7 +100,6 @@ SETUP.md               One-time setup and the daily checklist
 | `tools/new-day.sh [YYYY-MM-DD]` | Creates a day folder from the template (defaults to tomorrow). |
 | `tools/publish.sh <day>/directions.md` | Checks the folder is complete and pushes it when `status: ready`. |
 | `tools/GlamisPost/` + `tools/build-app.sh` | The Glamis Post Mac app (see above). |
-| `tools/nudge.py` + `tools/install-nudge.sh` | Apple Reminders on Andy's Mac: "create content" at 6:30 PM and "review drafts" at 8:15 PM the evening before each posting day. Also holds the ramp-up windows. |
 | `tools/measure_mockups.py` | Finds the screen area in each mockup PNG after a mockup is replaced. |
 
 Preview a day locally:

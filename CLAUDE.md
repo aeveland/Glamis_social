@@ -6,7 +6,7 @@ Daily Instagram (@glamisguide), Facebook Page, TikTok and YouTube Shorts content
 
 Posting started Mon 2026-10-12.
 
-Evening before each posting day: Andy has the screen recording, voiceover, screenshot and `directions.md` (status: ready) in by **7:30 PM PT**. The nightly build runs at **7:45 PM PT** ("Glamis nightly build" scheduled task). Reminders: create content 6:30 PM, review drafts 8:15 PM (`tools/nudge.py`).
+Evening before each posting day: Andy has the screen recording, voiceover, screenshot and `directions.md` (status: ready) in by **7:30 PM PT**. The nightly build runs at **7:45 PM PT** ("Glamis nightly build" scheduled task). There are no Apple Reminders for this: Andy does not want them, so never create reminders or calendar events for posting.
 
 | Time (PT) | Type | Asset | Publishing | Days |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Evening before each posting day: Andy has the screen recording, voiceover, scree
 
 Facebook goes to the Glamis Guide **Page**. Facebook Groups cannot be scheduled by any tool (Meta removed Groups API access), so never try to post to the group.
 
-Ramp-up windows (feed post daily): Halloween Oct 24–Nov 1 2026, Thanksgiving Nov 19–29 2026, New Year's Dec 26 2026–Jan 3 2027, Presidents' Day Feb 6–15 2027. The same list is in `tools/nudge.py`. Keep both in sync.
+Ramp-up windows (feed post daily): Halloween Oct 24–Nov 1 2026, Thanksgiving Nov 19–29 2026, New Year's Dec 26 2026–Jan 3 2027, Presidents' Day Feb 6–15 2027. The same list is in `tools/GlamisPost/main.swift`. Keep both in sync.
 
 Everything goes into Metricool **as drafts for review** (`createScheduledPostForReview`). Andy approves each evening. Never publish directly.
 
