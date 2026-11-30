@@ -5,7 +5,7 @@ import AppKit
 import SwiftUI
 import UniformTypeIdentifiers
 
-// MARK: - Schedule (keep in sync with CLAUDE.md and tools/nudge.py)
+// MARK: - Schedule (keep in sync with CLAUDE.md)
 
 let feedWeekdays: Set<Int> = [3, 5, 7]  // Calendar weekday: Sun=1 … Sat=7 → Tue, Thu, Sat
 let ramps: [(String, String, String)] = [
